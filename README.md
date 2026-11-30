@@ -12,7 +12,7 @@
 |---|---|---|
 | **04 · Evidence** | Can you prove what the AI did? | [AXIOM v0](https://rayoyelaja7.github.io/case/axiom-v0.html): one policy and a weekly evidence ledger over Claude Code, Codex, Antigravity and local models · Control tests (open item, disclosed) |
 | **03 · Policy** | What is the AI allowed to touch? | [GRC Controls Map](https://rayoyelaja7.github.io/case/grc-controls-map.html): red-team audit and V2 redesign of an AI control framework · [UMBRA](https://rayoyelaja7.github.io/case/umbra.html): regulatory conflict adjudication, design v2.1 |
-| **02 · Harness** | How does the AI act, and what stops it? | [AXIOM Harness](https://rayoyelaja7.github.io/case/axiom-harness.html): 11-layer agent architecture · COGNISEC: web security scanner with LLM-explained findings |
+| **02 · Harness** | How does the AI act, and what stops it? | [AXIOM Harness](https://rayoyelaja7.github.io/case/axiom-harness.html): 11-layer agent architecture · [COGNISEC](https://github.com/RayOyelaja7/cognisec): passive web security scanner, rebuilt after auditing my own v2 ([audit](https://github.com/RayOyelaja7/cognisec/blob/main/AUDIT.md)) |
 | **01 · Model + infrastructure** | Where does it all run? | [Hosted models](https://rayoyelaja7.github.io/case/model-inventory.html): SR 11-7 style inventory · Private models: local-only for sensitive data · [Reproducible AI workstation](https://rayoyelaja7.github.io/case/ai-workstation.html) · [Acoustic predictive maintenance](https://rayoyelaja7.github.io/case/acoustic-pm.html): edge AI, design stage |
 
 ### By the numbers
@@ -25,7 +25,7 @@ Logistics operations (2020–2025) → security and infrastructure cohort, inclu
 
 **Certifications in progress:** CISA (target Q2 2027) · ISACA AAIA, Advanced in AI Audit (target Q4 2027)
 
-**Public labs:** [osTicket on Azure](https://github.com/RayOyelaja7/osticket-prereqs) · [Cisco routing and switching lab](https://github.com/RayOyelaja7/cisco-routing-switching-lab) (in progress)
+**Public code:** [COGNISEC](https://github.com/RayOyelaja7/cognisec) · [osTicket on Azure](https://github.com/RayOyelaja7/osticket-prereqs) · [Cisco routing and switching lab](https://github.com/RayOyelaja7/cisco-routing-switching-lab) (in progress)
 
 ---
 
